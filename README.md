@@ -35,15 +35,6 @@ White-label platform that lets small appointment-based businesses (salons, clini
 - 90+ test files, CI verification script (typecheck, lint, tests, build) and an internal security review before deployment.
 - Status: MVP complete. Public demo and pilot with real businesses in progress.
 
-### GoalStreet — football trading game (mobile)
-Free-to-play app where users sign "cards" of real players from Europe's top 5 leagues; each card's value rises or falls with the player's real performance.
-
-- **Stack:** React Native + Expo · TypeScript · Expo Router · Zustand · Three.js / React Three Fiber (3D cards) · Skia · Supabase (Postgres)
-- Pricing engine written in pure TypeScript, decoupled from React: bonding-curve market against the house and post-match revaluation with capped daily moves.
-- Data pipeline that turns public sources (openfootball, Fantasy Premier League) into normalised CSV, SQL seed and an in-app catalogue of 2,600+ players.
-- Four working zones: market, squad, match news and private leagues. 105 tests cover the engine, data and game logic.
-- Product rule: the interface speaks like a football fan, not like an investor — no financial jargon in the UI.
-
 ### Yayos — care app for elderly people and caregivers *(DAM team project)*
 Two connected apps: a caregiver dashboard (location radar, medication schedule, contacts and alerts) and a high-accessibility app for the elderly user (SOS button, spoken pill reminders, one-tap calls).
 
