@@ -6,7 +6,7 @@
 
 Castellón, Spain · Spanish (native) · Valencian (C1) · English (C1)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Juan%20López-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juan-l%C3%B3pez-76a980316/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Juan%20López-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juan-lopez-cantavella/)
 [![Email](https://img.shields.io/badge/Email-juan.lopezcantavella%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:juan.lopezcantavella@gmail.com)
 
 </div>
